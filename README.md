@@ -138,7 +138,7 @@ Before pushing, replace hardcoded credentials with environment variables or a co
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@mohammed-irfanulla](https://github.com/YOUR_USERNAME)
+- GitHub: [@mohammed-Irfanulla](https://github.com/YOUR_USERNAME)
 
 ---
 
