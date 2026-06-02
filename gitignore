@@ -1,0 +1,28 @@
+# Compiled Java files
+*.class
+
+# Oracle JDBC driver (large binary, download separately)
+lib/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Database config (if you ever separate credentials into a file)
+config.properties
+db.properties
+*.env
