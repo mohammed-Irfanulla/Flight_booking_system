@@ -51,7 +51,7 @@ CANCELLATIONS    — Tracks cancelled tickets and refund status
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/mohammed-Irfanulla/flight-booking-system.git
+git clone https://github.com/mohammed-Irfanulla/Flight_booking_system.git
 cd flight-booking-system
 ```
 
